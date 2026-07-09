@@ -70,7 +70,7 @@ ProjectSettings/          # Unity project settings
 ## Links
 
 - 🎮 **itch.io:** https://phamducmanh.itch.io/space-blaster
-- 💼 **Portfolio:** <!-- TODO: add your portfolio URL here, e.g. https://your-portfolio.vercel.app -->
+- 💼 **Portfolio:** https://unity-developer-portfolio-delta.vercel.app/
 - 👤 **GitHub:** https://github.com/ManhPhDuc
 
 ---
